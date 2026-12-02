@@ -21,7 +21,7 @@ export const SITE: SiteConfig = {
   "heroLead": "Leve seus 35.000+ canais, jogos ao vivo e lançamentos no bolso. Compressão H265 que economiza dados móveis, funciona na Play Store ou App Store e espelha direto na TV.",
   "heroPrimaryCta": "Testar no Celular Grátis",
   "heroSecondaryCta": "Ver Planos Mobile",
-  "heroAlt": "Streaming móvel de alta velocidade no celular — IPTV para Celular",
+  "heroAlt": "Streaming móvel de alta velocidade no celular, IPTV para Celular",
   "heroSpecs": [
     {
       "label": "Plataformas",
@@ -79,7 +79,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "headphones",
       "title": "Ativação pelo próprio celular",
-      "desc": "Do WhatsApp para o aplicativo em 3 minutos — você copia e cola os dados no mesmo aparelho."
+      "desc": "Do WhatsApp para o aplicativo em 3 minutos, você copia e cola os dados no mesmo aparelho."
     }
   ],
   "nicheEyebrow": "Modo Mobile & Viagem",
@@ -109,7 +109,7 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Planos para Celular e TV",
   "plansTitle": "Assista no bolso e na sala",
-  "plansDescription": "Todos os planos liberam 2 telas simultâneas pelo mesmo valor — teste grátis antes de fechar.",
+  "plansDescription": "Todos os planos liberam 2 telas simultâneas pelo mesmo valor, teste grátis antes de fechar.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
@@ -241,7 +241,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Como peço o teste grátis de 5 horas?",
-      "a": "Clique em qualquer botão do WhatsApp nesta página — não pedimos cartão nem cadastro."
+      "a": "Clique em qualquer botão do WhatsApp nesta página, não pedimos cartão nem cadastro."
     }
   ],
   "extraFaq": [
