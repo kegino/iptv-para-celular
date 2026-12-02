@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "IPTVnoCelular",
   "tagline": "IPTV para celular Android e iOS no 4G/5G com espelhamento para TV",
   "homeTitle": "IPTV para Celular: Assista no Android e 4G/5G sem Travar",
-  "homeDescription": "Assista IPTV no celular Android ou iOS onde estiver: futebol ao vivo, filmes, séries e canais em HD/4K com baixo consumo de dados no 4G/5G e espelhamento na TV.",
+  "homeDescription": "IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 5h grátis.",
   "themeColor": "#061619",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -217,7 +217,7 @@ export const SITE: SiteConfig = {
   "ctaDescription": "Peça o teste grátis de 5 horas pelo WhatsApp e teste agora mesmo no seu Android ou iPhone.",
   "ctaPrimaryLabel": "Testar no Celular",
   "ctaSecondaryLabel": "Ver Planos",
-  "homeFaqTitle": "Perguntas frequentes sobre IPTV no Celular",
+  "homeFaqTitle": "Perguntas frequentes sobre IPTV para Celular",
   "homeFaq": [
     {
       "q": "Funciona tanto no celular Android quanto no iPhone?",
