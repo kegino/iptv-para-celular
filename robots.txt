@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iptvparacelular.site/sitemap.xml
