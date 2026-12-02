@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/assistir-iptv-no-celular-android.webp";
+import imgPost1 from "@/assets/blog/espelhar-celular-na-tv-iptv.webp";
+import imgPost2 from "@/assets/blog/iptv-no-celular-5g.webp";
+import imgPost3 from "@/assets/blog/iptv-no-celular-bateria.webp";
+import imgPost4 from "@/assets/blog/iptv-no-celular-dados-moveis.webp";
+import imgPost5 from "@/assets/blog/iptv-no-celular-e-na-tv.webp";
+import imgPost6 from "@/assets/blog/iptv-no-celular-fora-de-casa.webp";
+import imgPost7 from "@/assets/blog/iptv-no-celular-passo-a-passo.webp";
+import imgPost8 from "@/assets/blog/iptv-no-celular-travando.webp";
+import imgPost9 from "@/assets/blog/melhor-app-iptv-celular.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgIptvAndroid,
+  "image": imgPost0,
   "slug": "assistir-iptv-no-celular-android",
   "title": "Assistir IPTV no celular Android: guia completo",
   "seoTitle": "Assistir IPTV no celular Android: guia completo | Blog IPTV para Celular",
@@ -97,7 +96,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgSmartTv,
+  "image": imgPost1,
   "slug": "espelhar-celular-na-tv-iptv",
   "title": "Como espelhar o celular na TV para assistir IPTV",
   "seoTitle": "Como espelhar o celular na TV para assistir IPTV | Blog IPTV para Celular",
@@ -184,7 +183,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost2,
   "slug": "iptv-no-celular-5g",
   "title": "IPTV no celular com 5G: vale a pena?",
   "seoTitle": "IPTV no celular com 5G: vale a pena? | Blog IPTV para Celular",
@@ -270,7 +269,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost3,
   "slug": "iptv-no-celular-bateria",
   "title": "IPTV no celular e bateria: como assistir sem descarregar",
   "seoTitle": "IPTV no celular e bateria: como assistir sem descarregar | Blog IPTV para Celular",
@@ -357,7 +356,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost4,
   "slug": "iptv-no-celular-dados-moveis",
   "title": "IPTV no celular com dados móveis: consumo e dicas",
   "seoTitle": "IPTV no celular com dados móveis: consumo e dicas | Blog IPTV para Celular",
@@ -436,7 +435,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost5,
   "slug": "iptv-no-celular-e-na-tv",
   "title": "IPTV no celular e na TV: como usar o mesmo acesso",
   "seoTitle": "IPTV no celular e na TV: como usar o mesmo acesso | Blog IPTV para Celular",
@@ -515,7 +514,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost6,
   "slug": "iptv-no-celular-fora-de-casa",
   "title": "IPTV no celular fora de casa: ônibus, trabalho e viagem",
   "seoTitle": "IPTV no celular fora de casa: ônibus, trabalho e viagem | Blog IPTV para Celular",
@@ -599,7 +598,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost7,
   "slug": "iptv-no-celular-passo-a-passo",
   "title": "IPTV no celular passo a passo: do zero à primeira tela",
   "seoTitle": "IPTV no celular passo a passo: do zero à primeira tela | Blog IPTV para Celular",
@@ -668,7 +667,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost8,
   "slug": "iptv-no-celular-travando",
   "title": "IPTV no celular travando: causas e soluções",
   "seoTitle": "IPTV no celular travando: causas e soluções | Blog IPTV para Celular",
@@ -747,7 +746,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgIptvAndroid,
+  "image": imgPost9,
   "slug": "melhor-app-iptv-celular",
   "title": "Melhor app IPTV para celular: Smarters, XCIPTV ou TiviMate?",
   "seoTitle": "Melhor app IPTV para celular: Smarters, XCIPTV ou TiviMate? | Blog IPTV para Celular",
