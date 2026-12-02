@@ -1,0 +1,27 @@
+{
+  "name": "IPTV para Celular",
+  "short_name": "IPTVnoCelular",
+  "description": "IPTV para celular Android e iOS no 4G/5G com espelhamento para TV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#061619",
+  "theme_color": "#061619",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
