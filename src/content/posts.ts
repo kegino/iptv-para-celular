@@ -64,7 +64,7 @@ export const POSTS: BlogPost[] = [
       "id": "sec-5",
       "heading": "Testando antes de assinar",
       "paragraphs": [
-        "Teste no Wi-Fi e no 4G, em casa e fora de casa, em um jogo ao vivo e em um filme. Se a experiência foi boa nos seus cenários reais, veja os planos: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280."
+        "Teste no Wi-Fi e no 4G, em casa e fora de casa, em um jogo ao vivo e em um filme. Se a experiência foi boa nos seus cenários reais, veja os planos: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300."
       ],
       "bullets": []
     },
@@ -75,7 +75,7 @@ export const POSTS: BlogPost[] = [
         "Qual o melhor app de IPTV para Android? Depende do gosto: Smarters e XCIPTV têm interface de TV com guia e favoritos; o TiviMate é conhecido pela interface limpa. Compare no guia de melhor app.",
         "Preciso pagar pelo app? Os players mais usados têm versão gratuita. O acesso ao IPTV é o que é pago, por plano — e pode ser testado grátis antes.",
         "Funciona em qualquer Android? Em celulares Android recentes, sim. Em aparelhos muito antigos, o app pode não atualizar — teste antes de assinar.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -162,7 +162,7 @@ export const POSTS: BlogPost[] = [
         "Chromecast ou espelhamento: qual é melhor? O Chromecast, quando disponível: a TV recebe o vídeo direto da internet e o celular fica livre. O espelhamento mostra tudo o que está no celular.",
         "Preciso de Wi-Fi para espelhar? Sim, para o Chromecast e o espelhamento sem fio. O cabo HDMI não depende de rede.",
         "O espelhamento tem atraso? Pode ter um pequeno atraso, que não atrapalha filmes e novelas, mas pode incomodar em jogos ao vivo.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -248,7 +248,7 @@ export const POSTS: BlogPost[] = [
         "O 5G melhora o IPTV no celular? Ajuda onde o 4G sofre — locais lotados e trajeto — com mais velocidade e menos atraso. Em casa, no Wi-Fi, não muda nada.",
         "O 5G gasta mais dados? Não por si só: o que gasta dados é a qualidade do vídeo. Mantenha HD no 5G e deixe o Full HD para o Wi-Fi.",
         "Preciso de celular 5G para assistir IPTV? Não: o 4G e o Wi-Fi bastam. O 5G é um plus para quem já tem aparelho e cobertura.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -335,7 +335,7 @@ export const POSTS: BlogPost[] = [
         "Assistir IPTV gasta muita bateria? Sim: vídeo junta tela acesa, rede e processamento. Baixar brilho e qualidade é o que mais economiza.",
         "O modo economia de energia atrapalha o vídeo? Quase nada: ele reduz o consumo em segundo plano e limita o brilho. Vale ativar em sessões longas.",
         "Posso carregar o celular enquanto assisto? Pode, mas o aparelho pode esquentar. Prefira carregador de potência moderada e pause se esquentar demais.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -414,7 +414,7 @@ export const POSTS: BlogPost[] = [
         "Quanto de dados o IPTV consome por hora no celular? Depende da qualidade: em valores aproximados, qualidade baixa consome bem menos que Full HD, e o 4K consome muito mais. No 4G, prefira qualidade média ou baixa.",
         "Dá para assistir IPTV só no 4G? Dá, para sessões curtas. Para jogos inteiros e maratonas, o Wi-Fi é a escolha certa para não estourar a franquia.",
         "Wi-Fi público é seguro para assistir IPTV? É prático, mas prefira redes com senha e evite logins sensíveis nelas. Se a rede travar, volte para o 4G em qualidade baixa.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -482,7 +482,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Qual tela para cada momento",
       "paragraphs": [
         "Celular para o trajeto e a espera; TV para o jogo com a família e o filme da noite; computador para o jogo no horário de trabalho. Cada tela tem o seu momento, e o mesmo acesso acompanha você entre elas.",
-        "Se a experiência foi boa em todas as telas, veja os planos — Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280 — e escolha o ideal para a casa. O teste grátis serve para testar exatamente essa alternância."
+        "Se a experiência foi boa em todas as telas, veja os planos — Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 — e escolha o ideal para a casa. O teste grátis serve para testar exatamente essa alternância."
       ],
       "bullets": []
     },
@@ -493,7 +493,7 @@ export const POSTS: BlogPost[] = [
         "Preciso de uma conta para cada aparelho? Não: o mesmo acesso funciona no celular, na TV e no computador. Basta entrar com os mesmos dados no app de cada tela.",
         "Posso assistir no celular e na TV ao mesmo tempo? O número de telas simultâneas do plano é de 2 telas simultâneas em todos os planos.",
         "Espelhar ou usar o app da TV: qual é melhor? O app da TV costuma ser mais estável, porque não depende do celular. O espelhamento é ótimo para quem não tem app na TV.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -577,7 +577,7 @@ export const POSTS: BlogPost[] = [
         "Dá para assistir IPTV no ônibus? Dá, em qualidade média ou baixa e de preferência com conteúdo sob demanda, que sofre menos com a oscilação do 4G.",
         "O Wi-Fi do hotel aguenta IPTV? Em geral, sim, mas teste antes do jogo: se a rede oscilar, baixe a qualidade no app.",
         "Assistir fora de casa gasta muita bateria? Vídeo é um dos maiores gastos de bateria. Baixe brilho e qualidade e leve um carregador portátil.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
@@ -646,7 +646,7 @@ export const POSTS: BlogPost[] = [
       "id": "sec-5",
       "heading": "Quando vale assinar",
       "paragraphs": [
-        "Se o teste rodou bem nos seus horários e no seu aparelho, escolha um plano. Mensal R$35 para começar sem compromisso; Anual R$280 para o menor custo mensal."
+        "Se o teste rodou bem nos seus horários e no seu aparelho, escolha um plano. Mensal R$35 para começar sem compromisso; Anual R$300 para o menor custo mensal."
       ],
       "bullets": []
     }
@@ -725,7 +725,7 @@ export const POSTS: BlogPost[] = [
         "IPTV travando no celular: o que testar primeiro? Troque de rede (Wi-Fi para 4G ou o contrário) e baixe a qualidade no app. Esses dois testes isolam a causa em minutos.",
         "Baixar a qualidade resolve o travamento? Muitas vezes, sim: se a rede não entrega o suficiente para Full HD, o HD roda liso — e no celular a diferença é pequena.",
         "Quando devo falar com o suporte? Depois de testar outra rede, baixar a qualidade e reiniciar o aparelho. Informe canal, horário e modelo do celular.",
-        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$90, Semestral R$170, Anual R$280) e escolha o ideal para você."
+        "Quer começar? Chame no WhatsApp e peça o teste grátis — depois, veja os planos (Mensal R$35, Trimestral R$100, Semestral R$170, Anual R$300) e escolha o ideal para você."
       ],
       "bullets": []
     }
