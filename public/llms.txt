@@ -1,6 +1,6 @@
 # IPTV para Celular
 
-> IPTV para celular Android e iOS no 4G/5G com espelhamento para TV. IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 5h grátis.
+> IPTV para celular Android e iOS no 4G/5G com espelhamento para TV. IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 4h grátis.
 
 ## Visão Geral e Fatos Verificáveis
 - **Site oficial:** https://iptvparacelular.site/
@@ -17,7 +17,7 @@
 ## Páginas Principais
 - [Página Inicial](https://iptvparacelular.site/): IPTV para Celular: Assista no Android e 4G/5G sem Travar
 - [Planos e Preços](https://iptvparacelular.site/planos): Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280) com 2 telas.
-- [Teste Grátis](https://iptvparacelular.site/teste): Receba os dados no WhatsApp, cole no app do celular e teste canais, filmes e jogos por 5 horas.
+- [Teste Grátis](https://iptvparacelular.site/teste): Receba os dados no WhatsApp, cole no app do celular e teste canais, filmes e jogos por 4 horas.
 - [Como Funciona](https://iptvparacelular.site/como-funciona): Passo a passo de instalação e ativação em minutos.
 - [Benefícios](https://iptvparacelular.site/beneficios): Estabilidade H265, grade EPG, VOD atualizado e suporte no WhatsApp.
 - [Perguntas Frequentes (FAQ)](https://iptvparacelular.site/faq): Respostas diretas sobre compatibilidade, internet e pagamento.
@@ -39,7 +39,7 @@
 - **Consigo espelhar a tela do celular na TV?** Sim! Você pode espelhar por Chromecast, Smart View (Samsung), AirPlay ou recursos nativos do Android e iOS.
 - **Precisa baixar APK de site desconhecido no Android?** Não. Você pode baixar players seguros direto da Google Play Store oficial.
 - **Posso usar no celular e na Smart TV ao mesmo tempo?** Sim, nossos planos oferecem 2 telas simultâneas para assistir no celular e em outro dispositivo.
-- **Como peço o teste grátis de 5 horas?** Clique em qualquer botão do WhatsApp nesta página, não pedimos cartão nem cadastro.
+- **Como peço o teste grátis de 4 horas?** Clique em qualquer botão do WhatsApp nesta página, não pedimos cartão nem cadastro.
 
 ## Guias e Artigos do Blog
 - [Assistir IPTV no celular Android: guia completo](https://iptvparacelular.site/blog/assistir-iptv-no-celular-android): IPTV no celular Android: como instalar o app, entrar com os dados, ajustar a qualidade e testar antes de assinar — guia completo para Android.

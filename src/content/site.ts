@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "IPTVnoCelular",
   "tagline": "IPTV para celular Android e iOS no 4G/5G com espelhamento para TV",
   "homeTitle": "IPTV para Celular: Assista no Android e 4G/5G sem Travar",
-  "homeDescription": "IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 5h grátis.",
+  "homeDescription": "IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 4h grátis.",
   "themeColor": "#061619",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -172,7 +172,7 @@ export const SITE: SiteConfig = {
     {
       "n": "02",
       "title": "Peça seu teste no WhatsApp",
-      "desc": "Toque no botão e receba seu login de teste de 5 horas no próprio WhatsApp."
+      "desc": "Toque no botão e receba seu login de teste de 4 horas no próprio WhatsApp."
     },
     {
       "n": "03",
@@ -188,7 +188,7 @@ export const SITE: SiteConfig = {
     },
     {
       "n": "02",
-      "title": "Solicite o teste grátis de 5 horas",
+      "title": "Solicite o teste grátis de 4 horas",
       "desc": "Envie uma mensagem no WhatsApp avisando se seu aparelho é Android ou iPhone."
     },
     {
@@ -214,7 +214,7 @@ export const SITE: SiteConfig = {
   ],
   "ctaTitleStart": "Leve seus canais para",
   "ctaTitleHighlight": "qualquer lugar no celular",
-  "ctaDescription": "Peça o teste grátis de 5 horas pelo WhatsApp e teste agora mesmo no seu Android ou iPhone.",
+  "ctaDescription": "Peça o teste grátis de 4 horas pelo WhatsApp e teste agora mesmo no seu Android ou iPhone.",
   "ctaPrimaryLabel": "Testar no Celular",
   "ctaSecondaryLabel": "Ver Planos",
   "homeFaqTitle": "Perguntas frequentes sobre IPTV para Celular",
@@ -240,7 +240,7 @@ export const SITE: SiteConfig = {
       "a": "Sim, nossos planos oferecem 2 telas simultâneas para assistir no celular e em outro dispositivo."
     },
     {
-      "q": "Como peço o teste grátis de 5 horas?",
+      "q": "Como peço o teste grátis de 4 horas?",
       "a": "Clique em qualquer botão do WhatsApp nesta página, não pedimos cartão nem cadastro."
     }
   ],
@@ -262,21 +262,21 @@ export const SITE: SiteConfig = {
       "a": "Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280."
     }
   ],
-  "testeEyebrow": "Teste Mobile 5 Horas",
+  "testeEyebrow": "Teste Mobile 4 Horas",
   "testeTitleStart": "Ative em 3 minutos direto no",
   "testeTitleHighlight": "seu smartphone",
-  "testeDescription": "Receba os dados no WhatsApp, cole no app do celular e teste canais, filmes e jogos por 5 horas.",
+  "testeDescription": "Receba os dados no WhatsApp, cole no app do celular e teste canais, filmes e jogos por 4 horas.",
   "testeIncludes": [
     "Apps oficiais na Google Play Store e App Store",
     "Canais em SD, HD, Full HD e 4K para Wi-Fi ou 4G/5G",
-    "5 horas grátis sem cartão de crédito",
+    "4 horas grátis sem cartão de crédito",
     "2 telas simultâneas nos planos contratados",
     "Possibilidade de espelhar na TV em viagens",
     "Suporte rápido pelo próprio WhatsApp"
   ],
   "testeSteps": [
     "Baixe XCIPTV ou Smarters na loja oficial do seu celular.",
-    "Peça o teste de 5 horas no WhatsApp sem informar cartão.",
+    "Peça o teste de 4 horas no WhatsApp sem informar cartão.",
     "Cole os dados recebidos e valide a fluidez no Wi-Fi e no 4G/5G."
   ],
   "footerSummary": "IPTV para Celular permite assistir 35.000+ canais, filmes, séries e futebol ao vivo no Android e iPhone, com economia de dados no 4G/5G e 2 telas nos planos.",
