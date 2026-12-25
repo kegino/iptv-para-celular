@@ -9,7 +9,7 @@ export const Route = createFileRoute("/como-funciona")({
   head: () => ({
     ...pageMeta({
       title: `Como Funciona | ${SITE.brandName}`,
-      description: `Passo a passo completo para ativar e usar ${SITE.brandName} em poucos minutos, com suporte pelo WhatsApp.`,
+      description: `Passo a passo para ativar e usar ${SITE.brandName}, com teste grátis de 4 horas e suporte pelo WhatsApp.`,
       path: "/como-funciona",
     }),
     scripts: [
@@ -40,6 +40,7 @@ function ComoFunciona() {
       </div>
       <section className="container-page pb-20">
         <SectionHeading
+          as="h1"
           eyebrow={SITE.stepsEyebrow}
           title={<>Ativação <span className="text-primary">simples e rápida</span></>}
           description={`Veja os 6 passos para configurar e assistir em ${SITE.brandName}.`}

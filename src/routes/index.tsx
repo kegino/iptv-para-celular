@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Clock } from "lucide-react";
-import { canonicalUrl, pageMeta, SITE_URL } from "@/lib/seo";
+import { pageMeta, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { PlanCard } from "@/components/PlanCard";
@@ -21,7 +21,6 @@ export const Route = createFileRoute("/")({
       image: "/og-image.webp"
         }),
     links: [
-      { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as any,
     ],
     scripts: [
@@ -336,7 +335,7 @@ function GeoSummarySection() {
             <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-white/10 pt-5 text-sm">
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Catálogo</dt>
-                <dd className="mt-1 font-semibold text-foreground">35.000+ canais e VOD</dd>
+                <dd className="mt-1 font-semibold text-foreground">Mais de 35 mil canais e conteúdos</dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Conexões</dt>

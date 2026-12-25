@@ -16,27 +16,27 @@ export const Route = createFileRoute("/sitemap.xml")({
     handlers: {
       GET: async () => {
         const staticEntries: SitemapEntry[] = [
-          { path: "/", changefreq: "weekly", priority: "1.0" },
-          { path: "/planos", changefreq: "weekly", priority: "0.9" },
-          { path: "/beneficios", changefreq: "monthly", priority: "0.8" },
-          { path: "/como-funciona", changefreq: "monthly", priority: "0.8" },
-          { path: "/teste", changefreq: "weekly", priority: "0.9" },
-          { path: "/faq", changefreq: "monthly", priority: "0.7" },
-          { path: "/blog", changefreq: "weekly", priority: "0.8" },
-          { path: "/contato", changefreq: "monthly", priority: "0.6" },
-          { path: "/politica-de-privacidade", changefreq: "yearly", priority: "0.3" },
-          { path: "/termos-de-uso", changefreq: "yearly", priority: "0.3" },
+          { path: "/", lastmod: "2026-12-25", changefreq: "weekly", priority: "1.0" },
+          { path: "/planos", lastmod: "2026-12-25", changefreq: "weekly", priority: "0.9" },
+          { path: "/beneficios", lastmod: "2026-12-25", changefreq: "monthly", priority: "0.8" },
+          { path: "/como-funciona", lastmod: "2026-12-25", changefreq: "monthly", priority: "0.8" },
+          { path: "/teste", lastmod: "2026-12-25", changefreq: "weekly", priority: "0.9" },
+          { path: "/faq", lastmod: "2026-12-25", changefreq: "monthly", priority: "0.7" },
+          { path: "/blog", lastmod: "2026-12-25", changefreq: "weekly", priority: "0.8" },
+          { path: "/contato", lastmod: "2026-12-25", changefreq: "monthly", priority: "0.6" },
+          { path: "/politica-de-privacidade", lastmod: "2026-12-25", changefreq: "yearly", priority: "0.3" },
+          { path: "/termos-de-uso", lastmod: "2026-12-25", changefreq: "yearly", priority: "0.3" },
         ];
 
         const extraEntries: SitemapEntry[] = SITE.extraPages.map((ep) => ({
           path: `/${ep.slug}`,
-          changefreq: "weekly",
+          lastmod: "2026-12-25", changefreq: "weekly",
           priority: "0.85",
         }));
 
         const postEntries: SitemapEntry[] = POSTS.map((p) => ({
           path: `/blog/${p.slug}`,
-          lastmod: p.date,
+          lastmod: "2026-12-25",
           changefreq: "monthly",
           priority: "0.75",
         }));

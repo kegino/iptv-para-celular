@@ -7,8 +7,8 @@ export const SITE: SiteConfig = {
   "brandName": "IPTV para Celular",
   "shortName": "IPTVnoCelular",
   "tagline": "IPTV para celular Android e iOS no 4G/5G com espelhamento para TV",
-  "homeTitle": "IPTV para Celular: Assista no Android e 4G/5G sem Travar",
-  "homeDescription": "IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: futebol ao vivo, filmes, séries e canais em HD e 4K com espelhamento na TV. Peça 4h grátis.",
+  "homeTitle": "IPTV para Celular: Android e iOS no 4G/5G, teste de 4 horas",
+  "homeDescription": "IPTV para celular Android e iOS no Wi-Fi, 4G ou 5G: mais de 35 mil canais e conteúdos, 2 telas simultâneas e teste grátis de 4 horas sem cartão. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "themeColor": "#061619",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -18,7 +18,7 @@ export const SITE: SiteConfig = {
   "heroTitleStart": "IPTV para Celular com",
   "heroTitleHighlight": "leveza no 4G/5G",
   "heroTitleEnd": "e espelhamento na TV",
-  "heroLead": "Leve seus 35.000+ canais, jogos ao vivo e lançamentos no bolso. Compressão H265 que economiza dados móveis, funciona na Play Store ou App Store e espelha direto na TV.",
+  "heroLead": "Mais de 35 mil canais e conteúdos, jogos ao vivo, filmes e séries no celular, com espelhamento para TV compatível. Feito para assistir sem travar, dependendo da internet e do aparelho. Teste grátis de 4 horas e planos com 2 telas simultâneas.",
   "heroPrimaryCta": "Testar no Celular Grátis",
   "heroSecondaryCta": "Ver Planos Mobile",
   "heroAlt": "Streaming móvel de alta velocidade no celular, IPTV para Celular",
@@ -44,8 +44,6 @@ export const SITE: SiteConfig = {
       "detail": "Celular + Smart TV juntos"
     }
   ],
-  "ratingCount": "7.100",
-  "reviewCount": "7120",
   "benefitsEyebrow": "Liberdade para assistir",
   "benefitsTitleStart": "Sua TV completa na",
   "benefitsTitleHighlight": "palma da mão",
@@ -74,12 +72,12 @@ export const SITE: SiteConfig = {
     {
       "icon": "trophy",
       "title": "Futebol em qualquer lugar",
-      "desc": "Nunca mais perca gol do Brasileirão, Libertadores ou Champions quando estiver fora de casa."
+      "desc": "Acompanhe futebol ao vivo fora de casa, conforme a programação e a sua conexão.",
     },
     {
       "icon": "headphones",
       "title": "Ativação pelo próprio celular",
-      "desc": "Do WhatsApp para o aplicativo em 3 minutos, você copia e cola os dados no mesmo aparelho."
+      "desc": "Receba os dados no WhatsApp e copie e cole no aplicativo, no mesmo aparelho."
     }
   ],
   "nicheEyebrow": "Modo Mobile & Viagem",
@@ -109,16 +107,16 @@ export const SITE: SiteConfig = {
   ],
   "plansEyebrow": "Planos para Celular e TV",
   "plansTitle": "Assista no bolso e na sala",
-  "plansDescription": "Todos os planos liberam 2 telas simultâneas pelo mesmo valor, teste grátis antes de fechar.",
+  "plansDescription": "Todos os planos incluem 2 telas simultâneas e mais de 35 mil canais e conteúdos. Faça o teste grátis de 4 horas antes de fechar. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "planFeatures": [
-    "35.000+ Canais ao vivo",
+    "Mais de 35 mil canais e conteúdos",
     "Filmes e Séries atualizados",
     "Qualidade 4K, Full HD, HD, SD",
     "2 telas simultâneas inclusas",
     "Futebol e Esportes ao vivo",
     "Desenhos, Novelas e Kids",
     "Conteúdos Legendados e Dublados",
-    "Servidores H265 sem travamentos",
+    "Feito para assistir sem travar, dependendo da internet e do aparelho",
     "Compatível M3U, Xtream, MAG, HLS",
     "Suporte humano no WhatsApp"
   ],
@@ -137,7 +135,7 @@ export const SITE: SiteConfig = {
       "name": "Trimestral",
       "price": "R$100",
       "period": "3 meses de acesso",
-      "note": "Equivale a R$30,00/mês",
+      "note": "Equivale a R$33,33/mês",
       "keyword": "Plano Trimestral IPTV para Celular",
       "featured": false
     },
@@ -225,7 +223,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "O IPTV funciona bem na rede 4G e 5G?",
-      "a": "Sim. Com sinal 4G/5G estável os canais em SD e HD rodam perfeitamente, usando bem menos franquia do que vídeos em 4K."
+      "a": "É feito para assistir sem travar, dependendo da internet e do aparelho. Com sinal 4G/5G estável, canais em SD e HD usam bem menos franquia do que vídeos em 4K; avalie no teste de 4 horas.",
     },
     {
       "q": "Consigo espelhar a tela do celular na TV?",
@@ -263,7 +261,7 @@ export const SITE: SiteConfig = {
     }
   ],
   "testeEyebrow": "Teste Mobile 4 Horas",
-  "testeTitleStart": "Ative em 3 minutos direto no",
+  "testeTitleStart": "Teste de 4 horas direto no",
   "testeTitleHighlight": "seu smartphone",
   "testeDescription": "Receba os dados no WhatsApp, cole no app do celular e teste canais, filmes e jogos por 4 horas.",
   "testeIncludes": [
@@ -279,7 +277,7 @@ export const SITE: SiteConfig = {
     "Peça o teste de 4 horas no WhatsApp sem informar cartão.",
     "Cole os dados recebidos e valide a fluidez no Wi-Fi e no 4G/5G."
   ],
-  "footerSummary": "IPTV para Celular permite assistir 35.000+ canais, filmes, séries e futebol ao vivo no Android e iPhone, com economia de dados no 4G/5G e 2 telas nos planos.",
+  "footerSummary": "IPTV para Celular: mais de 35 mil canais e conteúdos, filmes, séries e futebol ao vivo no Android e iPhone, 2 telas simultâneas nos planos e teste grátis de 4 horas. Feito para assistir sem travar, dependendo da internet e do aparelho.",
   "legalNotice": "Use sempre players oficiais disponíveis na Play Store ou App Store e respeite as normas locais de uso.",
   "extraPages": [
     {
@@ -287,7 +285,7 @@ export const SITE: SiteConfig = {
       "label": "Iptv No Celular Android",
       "title": "IPTV no celular Android: o guia direto ao ponto",
       "seoTitle": "IPTV no celular Android: o guia direto ao ponto | IPTV para Celular",
-      "description": "IPTV no celular Android: quais apps baixar, como configurar Smarters, XCIPTV e TiviMate, e como assistir sem travar no Wi-Fi e nos dados móveis.",
+      "description": "IPTV no celular Android: quais apps baixar, como configurar Smarters, XCIPTV e TiviMate, e como assistir no Wi-Fi e nos dados móveis — feito para assistir sem travar, dependendo da internet e do aparelho.",
       "lead": "Android é o sistema da maioria dos celulares no Brasil — e também o mais flexível para IPTV: há vários apps bons na loja, a configuração leva minutos e dá para ajustar a qualidade conforme a internet. Este guia cobre o essencial: apps, configuração e ajustes que evitam travamento.",
       "keyword": "iptv no celular android",
       "blocks": [
@@ -321,11 +319,11 @@ export const SITE: SiteConfig = {
           "bullets": []
         },
         {
-          "heading": "Quer levar sua TV no bolso??",
+          "heading": "Quer testar no seu celular?",
           "paragraphs": [
             "Peça o teste grátis, receba os dados no WhatsApp e comece a assistir no celular em minutos.",
             "Falar no WhatsApp →",
-            "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
+            "Atendimento pelo WhatsApp"
           ],
           "bullets": []
         }
@@ -384,11 +382,11 @@ export const SITE: SiteConfig = {
           "bullets": []
         },
         {
-          "heading": "Quer levar sua TV no bolso??",
+          "heading": "Quer testar no seu celular?",
           "paragraphs": [
             "Peça o teste grátis, receba os dados no WhatsApp e comece a assistir no celular em minutos.",
             "Falar no WhatsApp →",
-            "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
+            "Atendimento pelo WhatsApp"
           ],
           "bullets": []
         }
